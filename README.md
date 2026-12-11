@@ -10,7 +10,7 @@ Built for the [make.fun bounty](https://make.fun/bounty/u-tidy-panda-32-the-funn
 
 > My last percent. Spend it better than you spent the other ninety-nine.
 
-Seventy-four characters. One breath, no setup to decode.
+Seventy characters. One breath, no setup to decode.
 
 ## Why it should land
 
